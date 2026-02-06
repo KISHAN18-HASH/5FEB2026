@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create flower in css</title>
+    <style>
+        #p{
+            width: 600px;
+            height: 600px;
+            background: red;
+            margin: auto;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .common{
+            width: 300px;
+            height: 300px;
+            position: absolute;
+            
+
+        }
+
+           .blue{
+            background: blue;
+            border-bottom-left-radius: 300px;
+            border-top-right-radius: 300px;
+            bottom: 0px;
+            right: 0px;
+        
+        }
+
+        .green{
+            background: green;
+            border-top-left-radius:300px;
+            border-bottom-right-radius:300px;
+            top:0px;
+            right: 0;
+            
+        }
+
+        .yellow{
+        background: yellow; 
+        border-bottom-left-radius:300px;
+        border-top-right-radius:300px;
+        top:0px;
+        left:0px;
+
+        }
+
+        .pink{
+            background: pink;
+            border-top-left-radius:300px;
+            border-bottom-right-radius:300px;
+            bottom:0px;
+            left:0px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="p">
+    <div class="common c1 blue"></div>
+    <div class="common c2 green"></div>
+    <div class="common c3 yellow"></div>
+    <div class="common c4 pink"></div>
+    </div>
+</body>
+</html>
